@@ -23,9 +23,9 @@
 "FPW: A Fast-Path Write Protocol for Straggler Mitigation in Erasure-Coded Storage".
 _The IEEE International Conference on Cluster Computing (IEEE Cluster 2026)_ (**CCF B**)
 
-[37] Fan Yu, Guodong Li, Si Wu, Weijun Fang, Sihuang Hu.
-Coupling Local and Global Parities for Efficient and Reliable Wide-Stripe Storage Systems.
-The 45nd International Symposium on Reliable Distributed Systems (IEEE SRDS 2026) (**CCF B**)
+[37] Fan Yu, Guodong Li, **Si Wu***, Weijun Fang, Sihuang Hu.
+"Coupling Local and Global Parities for Efficient and Reliable Wide-Stripe Storage Systems".
+_The 45nd International Symposium on Reliable Distributed Systems (IEEE SRDS 2026)_ (**CCF B**)
 
 [36] Chaoqun Li, Tao Luo, Keyuan Qiu, Jinyao Liu, Xianglong Zhang, Huanle Zhang, **Si Wu***, Feng Li, Xiuzhen Cheng, Pengfei Hu.
 FedRFF: Enhanced Federated Random Fourier Feature Framework for IoT Anomaly Detection.
