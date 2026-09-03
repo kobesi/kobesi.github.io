@@ -15,7 +15,7 @@
 
 吴思，男，1990年3月出生。2011年和2016年分别获得中国科学技术大学计算机科学与技术学院的学士和博士学位。曾先后任职于华为、香港中文大学（博士后研究员）和中国科学技术大学（特任副研究员），于2024年7月加入山东大学（青岛）。
 
-发表CCF A类论文16篇、B类论文14篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
+发表CCF A类论文17篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
 
 主持国自然青年项目&面上项目、安徽省青年项目、山东省科技厅科技中小企业创新能力提升项目，及同Oppo、浪潮云、爱特云翔等企业合作的横向项目。
 
@@ -24,6 +24,14 @@
 ## 发表论文
 
 #### 2026
+
+[40] Nianyou Liu#, Dingyi Jia#, **Si Wu***, Feng Li, Pengfei Hu.
+"UMerge: I/O-efficient Stripe Merging in Locally Repairable Codes with Uniform Locality".
+_Journal of Systems Architecture (JSA), 2026_ (**CCF B**)
+
+[39] Chaoqun Li, Tao Luo, Keyuan Qiu, Zhejie Xu, Jinyao Liu, Wenhao Li, **Si Wu**, Feng Li, Pengfei Hu.
+"Reinforcement-Guided Adaptive Manifold Perturbation Framework for Robust AI-Generated Text Detection".
+_IEEE Transactions on Dependable and Secure Computing (TDSC), 2026._ (**CCF A**)
 
 [38] Dingyi Jia, **Si Wu***, Chaoqun Li, Tao Luo, Yubiao Pan, Feng Li, Pengfei Hu.
 "FPW: A Fast-Path Write Protocol for Straggler Mitigation in Erasure-Coded Storage".
