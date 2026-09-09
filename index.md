@@ -15,7 +15,7 @@
 
 吴思，男，1990年3月出生。2011年和2016年分别获得中国科学技术大学计算机科学与技术学院的学士和博士学位。曾先后任职于华为、香港中文大学（博士后研究员）和中国科学技术大学（特任副研究员），于2024年7月加入山东大学（青岛）。
 
-发表CCF A类论文17篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
+发表CCF A类论文18篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
 
 主持国自然青年项目&面上项目、安徽省青年项目、山东省科技厅科技中小企业创新能力提升项目，及同Oppo、浪潮云、爱特云翔等企业合作的横向项目。
 
@@ -25,9 +25,13 @@
 
 #### 2026
 
+[41] Chaoqun Li, **Si Wu***, Jinyao Liu, Feng Li, Pengfei Hu.
+"Exploiting Product Codes for Efficient Wide Stripe Generation with Repair Efficiency Guarantee".
+_IEEE Transactions on Computers (TC), 2026._ (**CCF A**)
+
 [40] Nianyou Liu#, Dingyi Jia#, **Si Wu***, Feng Li, Pengfei Hu.
 "UMerge: I/O-efficient Stripe Merging in Locally Repairable Codes with Uniform Locality".
-_Journal of Systems Architecture (JSA), 2026_ (**CCF B**)
+_Journal of Systems Architecture (JSA), 2026._ (**CCF B**)
 
 [39] Chaoqun Li, Tao Luo, Keyuan Qiu, Zhejie Xu, Jinyao Liu, Wenhao Li, **Si Wu**, Feng Li, Pengfei Hu.
 "Reinforcement-Guided Adaptive Manifold Perturbation Framework for Robust AI-Generated Text Detection".
@@ -35,15 +39,15 @@ _IEEE Transactions on Dependable and Secure Computing (TDSC), 2026._ (**CCF A**)
 
 [38] Dingyi Jia, **Si Wu***, Chaoqun Li, Tao Luo, Yubiao Pan, Feng Li, Pengfei Hu.
 "FPW: A Fast-Path Write Protocol for Straggler Mitigation in Erasure-Coded Storage".
-_The IEEE International Conference on Cluster Computing (IEEE Cluster 2026)_ (**CCF B**)
+_The IEEE International Conference on Cluster Computing (IEEE Cluster 2026)._ (**CCF B**)
 
 [37] Fan Yu, Guodong Li, **Si Wu***, Weijun Fang, Sihuang Hu.
 "Coupling Local and Global Parities for Efficient and Reliable Wide-Stripe Storage Systems".
-_The 45nd International Symposium on Reliable Distributed Systems (IEEE SRDS 2026)_ (**CCF B**)
+_The 45nd International Symposium on Reliable Distributed Systems (IEEE SRDS 2026)._ (**CCF B**)
 
 [36] Chaoqun Li, Tao Luo, Keyuan Qiu, Jinyao Liu, Xianglong Zhang, Huanle Zhang, **Si Wu***, Feng Li, Xiuzhen Cheng, Pengfei Hu.
 FedRFF: Enhanced Federated Random Fourier Feature Framework for IoT Anomaly Detection.
-IEEE ICDCS 2026 (**CCF B**)
+IEEE ICDCS 2026. (**CCF B**)
 
 [35] Jinyao Liu, **Si Wu***, Haoyuan Ma, Chaoqun Li, Shaowei Li, Hongjing Yu, Fengxi Zhou, Feng Li, Xiuzhen Cheng, Pengfei Hu.
 UHM: Unified Transferring and Pooling over Heterogeneous GPU Memories.
@@ -51,15 +55,15 @@ IEEE Transactions on Computers (TC), 2026. (**CCF A**, <font color="red">UHM打�
 
 [34] Jinyao Liu, **Si Wu***, Mingda Han, Tianxing Li, Shuai Bai, Chaoqun Li, Shaowei Li, Pengfei Hu.
 CloudClaw: A Recoverable Execution Substrate for Multi-Tenant LLM Agents.
-The 1st Workshop on Mobile Agentic Systems (AutoSys 2026)
+The 1st Workshop on Mobile Agentic Systems (AutoSys 2026).
 
 [33] Jinyao Liu, **Si Wu**, Haoyuan Ma, Chaoqun Li, Hongjing Yu, Dingyi Jia, Feng Li and Pengfei Hu.
 BeeQoS: A Cloud-Native QoS System for Adaptive and Scalable Multi-Priority Bandwidth Guarantees.
-ACM WWW 2026 (**CCF A**)
+ACM WWW 2026. (**CCF A**)
 
 [32] Chaoqun Li, **Si Wu**, Yijun Lu, Yuyin Ma, Jinyao Liu, Dingyi Jia, Mingda Han, Feng Li and Pengfei Hu.
 CEAT: Context-Emotion Adversarial Training Framework for Robust Emotion-Driven Fraud Detection.
-ACM WWW 2026 (**CCF A**)
+ACM WWW 2026. (**CCF A**)
 
 [31] Hongjing Yu, **Si Wu***, JinYao Liu, Feng Li.
 ROE: Repair-Oriented Encoding for Erasure Codes with Localities.
