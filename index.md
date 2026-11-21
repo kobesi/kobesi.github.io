@@ -15,13 +15,23 @@
 
 吴思，男，1990年3月出生。2011年和2016年分别获得中国科学技术大学计算机科学与技术学院的学士和博士学位。曾先后任职于华为、香港中文大学（博士后研究员）和中国科学技术大学（特任副研究员），于2024年7月加入山东大学（青岛）。
 
-发表CCF A类论文18篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
+发表CCF A类论文20篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
 
 主持国自然青年项目&面上项目、安徽省青年项目、山东省科技厅科技中小企业创新能力提升项目，及同Oppo、浪潮云、爱特云翔等企业合作的横向项目。
 
 以第一作者身份获得SRDS 2020最佳论文奖。
 
 ## 发表论文
+
+#### Accepted 
+
+[43] **Si Wu**, Guantian Lin, Patrick P. C. Lee, and Dingyi Jia.
+"LEAP: Minimizing Cross-Cluster Data Transfers for Multi-Block Repair in Locally Repairable Codes".
+Accepted for publication in _IEEE Transactions on Computers (TC)._ (**CCF A**)
+
+[42] Chaoqun Li, Zhisen Zhang; Tao Han; Jinyao Liu; **Si Wu**, Feng Li, Xiuzhen Cheng, Pengfei Hu.
+"Soar: A High-Throughput GPU Sharing Framework for Cloud AI Workloads".
+Accepted for publication in _IEEE Transactions on Computers (TC)._ (**CCF A**)
 
 #### 2026
 
@@ -51,7 +61,7 @@ IEEE ICDCS 2026. (**CCF B**)
 
 [35] Jinyao Liu, **Si Wu***, Haoyuan Ma, Chaoqun Li, Shaowei Li, Hongjing Yu, Fengxi Zhou, Feng Li, Xiuzhen Cheng, Pengfei Hu.
 UHM: Unified Transferring and Pooling over Heterogeneous GPU Memories.
-IEEE Transactions on Computers (TC), 2026. (**CCF A**, <font color="red">UHM打通了国产异构GPU显存的通信，并构建了异构显存/内存池</font>)
+IEEE Transactions on Computers (TC), 2026. (**CCF A**, UHM打通了国产异构GPU显存的通信，并构建了异构显存/内存池)
 
 [34] Jinyao Liu, **Si Wu***, Mingda Han, Tianxing Li, Shuai Bai, Chaoqun Li, Shaowei Li, Pengfei Hu.
 CloudClaw: A Recoverable Execution Substrate for Multi-Tenant LLM Agents.
@@ -85,7 +95,7 @@ IEEE/ACM IWQoS 2025. (**CCF B**)
 
 [27] Chaoqun Li, Rongsheng Fan, Hesong Wang, Mingda Han, **Si Wu**, Feng Li, and Pengfei Hu.
 TSAJS: Efficient Multi-Server Joint Task Scheduling Scheme for Mobile Edge Computing.
-IEEE ICDCS 2025. (**CCF B**, <font color="red">Best Presentation Award</font>)
+IEEE ICDCS 2025. (**CCF B**, Best Presentation Award)
 
 [26] **Si Wu**, Guantian Lin, Patrick P. C. Lee, and Yinlong Xu.
 Leveled Product Codes for Optimal Block Repairs in Geo-distributed Storage Systems.
