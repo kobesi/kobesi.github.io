@@ -29,7 +29,7 @@
 "LEAP: Minimizing Cross-Cluster Data Transfers for Multi-Block Repair in Locally Repairable Codes".
 Accepted for publication in _IEEE Transactions on Computers (TC)._ (**CCF A**)
 
-[42] Chaoqun Li, Zhisen Zhang; Tao Han; Jinyao Liu; **Si Wu**, Feng Li, Xiuzhen Cheng, Pengfei Hu.
+[42] Chaoqun Li, Zhisen Zhang, Tao Han, Jinyao Liu, **Si Wu**, Feng Li, Xiuzhen Cheng, Pengfei Hu.
 "Soar: A High-Throughput GPU Sharing Framework for Cloud AI Workloads".
 Accepted for publication in _IEEE Transactions on Computers (TC)._ (**CCF A**)
 
