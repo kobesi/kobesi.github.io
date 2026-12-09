@@ -27,7 +27,7 @@
 
 [44] Hongjing Yu, **Si Wu***, JinYao Liu, Zhisen Zhang, Xiuzhen Cheng, Feng Li.
 "DEFND: Decoupling Failure and Upgrade Domains for Efficient LRC Deployment".
-_IEEE INFOCOM 2027._ (AR: 400/2388=16.75%) (**CCF A**)
+_IEEE INFOCOM 2027_ (AR: 400/2388=16.75%). (**CCF A**)
 
 [43] **Si Wu**, Guantian Lin, Patrick P. C. Lee, Dingyi Jia.
 "LEAP: Minimizing Cross-Cluster Data Transfers for Multi-Block Repair in Locally Repairable Codes".
