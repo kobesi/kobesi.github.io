@@ -15,7 +15,7 @@
 
 吴思，男，1990年3月出生。2011年和2016年分别获得中国科学技术大学计算机科学与技术学院的学士和博士学位。曾先后任职于华为、香港中文大学（博士后研究员）和中国科学技术大学（特任副研究员），于2024年7月加入山东大学（青岛）。
 
-发表CCF A类论文20篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
+发表CCF A类论文21篇、B类论文15篇，包括TON、TC、TPDS；INFOCOM、FAST、WWW、SRDS、ICDCS、ICCD、IWQoS、ICPP、Cluster等。
 
 主持国自然青年项目&面上项目、安徽省青年项目、山东省科技厅科技中小企业创新能力提升项目，及同Oppo、浪潮云、爱特云翔等企业合作的横向项目。
 
@@ -23,9 +23,13 @@
 
 ## 发表论文
 
-#### Accepted 
+#### 2027 
 
-[43] **Si Wu**, Guantian Lin, Patrick P. C. Lee, and Dingyi Jia.
+[44] Hongjing Yu, **Si Wu***, JinYao Liu, Zhisen Zhang, Xiuzhen Cheng, Feng Li.
+"DEFND: Decoupling Failure and Upgrade Domains for Efficient LRC Deployment".
+_IEEE INFOCOM 2027._ (AR: 400/2388=16.75%) (**CCF A**)
+
+[43] **Si Wu**, Guantian Lin, Patrick P. C. Lee, Dingyi Jia.
 "LEAP: Minimizing Cross-Cluster Data Transfers for Multi-Block Repair in Locally Repairable Codes".
 Accepted for publication in _IEEE Transactions on Computers (TC)._ (**CCF A**)
 
